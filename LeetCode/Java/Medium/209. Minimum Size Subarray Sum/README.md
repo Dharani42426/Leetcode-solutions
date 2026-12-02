@@ -1,6 +1,6 @@
 # 📝 209. Minimum Size Subarray Sum (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/minimum-size-subarray-sum/?utm_source=chatgpt.com)
+🔗 [Problem Link](https://leetcode.com/problems/minimum-size-subarray-sum/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
@@ -8,8 +8,8 @@
 Array, Binary Search, Sliding Window, Prefix Sum
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 1 ms
+- **Memory:** 68.7 MB
 
 ---
 
@@ -17,7 +17,7 @@ Array, Binary Search, Sliding Window, Prefix Sum
 
 Given an array of positive integers  `nums`  and a positive integer  `target` , return  *the  **minimal length**  of a*  *subarray*  *whose sum is greater than or equal to*   `target` . If there is no such subarray, return  `0`  instead.
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: target = 7, nums = [2,3,1,2,4,3]
