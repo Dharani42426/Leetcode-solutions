@@ -19,7 +19,7 @@ You are given a string  `s`  and an integer  `k` . You can choose any character 
 
 Return  *the length of the longest substring containing the same letter you can get after performing the above operations* .
 
-OriginalJava **Example 1:**
+**Example 1:**
 
 ```
 Input: s = "ABAB", k = 2
