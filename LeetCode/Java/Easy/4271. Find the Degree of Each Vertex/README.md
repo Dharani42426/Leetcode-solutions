@@ -8,8 +8,8 @@
 Array, Graph Theory, Matrix
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 4 ms
+- **Memory:** 48.4 MB
 
 ---
 
