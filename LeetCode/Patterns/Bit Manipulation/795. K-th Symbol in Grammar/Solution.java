@@ -1,18 +1,15 @@
 class Solution {
     public int kthGrammar(int n, int k) {
-        String s = "0";
-        for(int i=2; i<=n; i++){
-            StringBuilder str = new StringBuilder();
-            for(int j=0; j<s.length(); j++){
-                if(s.charAt(j)=='0'){
-                    str.append("01");
-                }
-                else{
-                    str.append("10");
-                }
-            }
-            s = str.toString();
+        if(n==1){
+            return 0;
         }
-        return s.charAt(k-1)-'0';
+        int total = (int)Math.pow(2,n-1);
+        int mid = total/2;
+        if(k<=mid){
+            return kthGrammar(n-1,k);
+        }
+        else{
+            return 1-kthGrammar(n-1,k-mid);
+        }
     }
 }
