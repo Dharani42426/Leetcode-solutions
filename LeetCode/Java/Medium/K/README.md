@@ -1,6 +1,6 @@
 # 📝 K (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/k-th-symbol-in-grammar/?utm_source=chatgpt.com)
+🔗 [Problem Link](https://leetcode.com/problems/k-th-symbol-in-grammar)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Java-blue)
 
